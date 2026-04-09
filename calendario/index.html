@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Horario — Primer Semestre 2025</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            text-align: center;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 8px;
+        }
+        caption {
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+        /* Colores para mostrar uniones */
+        .colspan { background-color: #87CEFA; }   /* Azul */
+        .rowspan { background-color: #90EE90; }   /* Verde */
+        .combinado { background-color: #DDA0DD; } /* Morado */
+    </style>
+</head>
+<body>
+    <table>
+        <caption>Horario — Primer Semestre 2025</caption>
+        <thead>
+            <tr>
+                <th rowspan="2">Hora</th>
+                <th colspan="3">Turno Mañana</th>
+                <th colspan="2">Turno Tarde</th>
+            </tr>
+            <tr>
+                <th>Lunes</th>
+                <th>Martes</th>
+                <th>Miércoles</th>
+                <th>Jueves</th>
+                <th>Viernes</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>07:00</td>
+                <td class="rowspan" rowspan="2">Ing. Web I</td>
+                <td class="rowspan" rowspan="2">Física</td>
+                <td>—</td>
+                <td class="combinado" colspan="2" rowspan="2">Laboratorio</td>
+            </tr>
+            <tr>
+                <td>08:00</td>
+                <td>—</td>
+            </tr>
+            <tr>
+                <td>09:00</td>
+                <td>BD</td>
+                <td>—</td>
+                <td>BD</td>
+                <td class="rowspan" rowspan="2">Ing. Web I</td>
+                <td>Redes</td>
+            </tr>
+            <tr>
+                <td>10:00</td>
+                <td>—</td>
+                <td>Redes</td>
+                <td>—</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="6">Total de materias: 5 — Total de créditos: 20</td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+</html>
